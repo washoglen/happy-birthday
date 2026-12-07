@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#21131F" />
+  <title>Yvonne: Her Story Continues. | December 08, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div id="ambientBokeh" class="ambient-bokeh" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+  <audio id="bgMusicAudio" src="/audio/birthday-music.mp3" loop preload="none"></audio>
+  <div class="global-progress" aria-hidden="true"><div id="globalProgressBar" class="global-progress__bar"></div></div>
+
+  <main class="stage">
+    <!-- 00 INVITATION -->
+    <section id="chapter-00" class="scene scene--invitation is-active">
+      <div class="invitation-bg" aria-hidden="true">
+        <img class="invitation-bg__img" src="/images/cover.png" alt="" onerror="this.style.display='none'" />
+        <div class="invitation-bg__overlay"></div>
+      </div>
+      <div class="inner invitation-stack">
+        <p class="invitation-date">DECEMBER 08, 2026</p>
+        <h1>HER STORY CONTINUES.</h1>
+        <p class="quote">Some people become part of our stories in ways we could never have planned.</p>
+        <p class="prose prose--champagne">Today, this little world is yours, Yvonne. A celebration of the woman you are, the woman you are becoming, the dreams you carry, and the little things that make you unmistakably YOU.</p>
+        <p class="quote">Come on, Queen. Your story awaits.</p>
+        <button id="beginJourneyBtn" class="btn" type="button">Begin The Journey ✨ →</button>
+      </div>
+    </section>
+
+    <!-- 01 THE DAY -->
+    <section id="chapter-01" class="scene scene--world">
+      <div class="inner split">
+        <div class="photo-frame">
+          <img data-photo-slot src="/images/portrait-01.jpeg" alt="Portrait of Yvonne Kayaja" />
+          <div class="photo-frame__placeholder"><span>Yvonne Kayaja</span><code>assets/images/yvonne/portrait-01.jpg</code></div>
+        </div>
+        <div>
+          <span class="eyebrow">THE DAY THE WORLD GOT YOU</span>
+          <h2 class="title">December 8.</h2>
+          <p class="quote">A day that would have passed like any other date on the calendar, had the world not welcomed someone who would eventually become so special to me.</p>
+          <p class="prose">A woman with her own personality, her own dreams, her own way of doing things, and a life that existed long before our paths crossed.</p>
+          <div class="nav">
+            <button type="button" class="back" data-go-scene="0">‹ back</button>
+            <button id="playBirthdayTuneBtn" class="btn" type="button">Play Her Birthday Tune ♪ →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 BIRTHDAY + WISH -->
+    <section id="chapter-02" class="scene scene--hbd">
+      <div class="inner inner--narrow">
+        <div class="candle-glow-ring">
+          <svg class="candle-svg" viewBox="0 0 64 92" aria-hidden="true">
+            <g class="candle-flame">
+              <path d="M32 6 C25 16 25 24 32 27 C39 24 39 16 32 6 Z" fill="#F6B94E" />
+              <path d="M32 13 C29 19 29 24 32 26 C35 24 35 19 32 13 Z" fill="#FFF3C4" />
+            </g>
+            <rect x="31" y="26" width="2" height="7" fill="#E9D5AC" />
+            <rect x="21" y="33" width="22" height="50" rx="5" fill="#E8B9C8" />
+            <path d="M21 41 Q27 46 32 40 T43 42 L43 38 Q32 35 21 38 Z" fill="#FFF3C4" />
+          </svg>
+        </div>
+        <h2 class="hbd-title">Happy birthday, my Ivy Queen.</h2>
+        <p class="quote quote--blush">May your dreams find room to grow. May you discover new reasons to smile. May you have the courage to pursue the things that matter to you.</p>
+        <p class="prose prose--champagne">And may you always remember that your life is worth celebrating, even on the ordinary days when nobody is singing happy birthday.</p>
+        <button id="makeWishBtn" class="btn" type="button">Make A Wish ✨</button>
+        <p id="wishStatus" class="wish-status" aria-live="polite"></p>
+        <div class="nav">
+          <button type="button" class="back" data-go-scene="1">‹ back</button>
+          <button type="button" class="btn" data-go-scene="3">Keep Going, Ivy Queen ✨ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 BECOMING HER -->
+    <section id="chapter-03" class="scene scene--becoming">
+      <div class="inner split">
+        <div class="photo-frame">
+          <img data-photo-slot src="/images/editorial-02.jpg" alt="Yvonne" />
+          <div class="photo-frame__placeholder"><span>Yvonne</span><code>assets/images/yvonne/editorial-02.jpg</code></div>
+        </div>
+        <div>
+          <span class="eyebrow">BECOMING HER</span>
+          <h2 class="title">Becoming Her.</h2>
+          <p class="quote">I have watched you grow into a more confident and courageous woman. There is something beautiful about seeing you become more comfortable with yourself and the person you are.</p>
+          <p class="prose prose--champagne">You have a life ahead of you that belongs entirely to you. I hope you keep discovering what you are capable of becoming. There is still so much of Yvonne waiting to unfold.</p>
+          <div class="nav">
+            <button type="button" class="back" data-go-scene="2">‹ back</button>
+            <button type="button" class="btn" data-go-scene="4">Read Your Letter 💌 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 LETTER -->
+    <section id="chapter-04" class="scene scene--letter">
+      <div class="inner inner--narrow">
+        <div id="envelopeBox" class="envelope-box">
+          <span class="eyebrow eyebrow--blush">A LETTER FOR YOU</span>
+          <h2 class="title title--sm">A Little Something From Me</h2>
+          <button id="openLetterBtn" class="wax-seal-btn" type="button" aria-label="Break wax seal and open letter">Open</button>
+          <article class="letter-paper" aria-label="Birthday letter from Glen">
+            <h3>Dear Yvonne,</h3>
+            <p>There are many things I could write about you, but I want to begin with the little things.</p>
+            <p>I love how you sound when we are on video calls. I love your smile, especially when those dimples show up. I love how you get shy when you love. These are small details, but they have become part of the picture I carry of you.</p>
+            <p>I admire the woman you are becoming. Your confidence, your courage and the maturity you have grown into. I know you have dreams of having your own ranch someday. I also know veterinary medicine was once something you wanted to pursue, before life took you through agribusiness and caregiving.</p>
+            <p>I hope you never stop dreaming about that ranch.</p>
+            <p>I hope you get to build something beautiful, something that reflects your own vision. And I hope you remember that your journey does not have to look exactly like the one you imagined when you were younger.</p>
+            <p>I also want to thank you for the ways you have cared for me.</p>
+            <p>You have made sure I eat. You have supported me when I have been stuck. You have given me hope. Those things might seem ordinary to you, but they have meant a great deal to me.</p>
+            <p>And here is something I have come to believe:</p>
+            <p>Love is not always perfect. It is not simply about you or me, or about who gives more and who receives more. It is about the feelings that live inside us and find their way out through gestures, actions, words, and simply being present for one another.</p>
+            <p>It is about supporting each other.</p>
+            <p>It is about recognising that two people are still individuals, each with their own dreams, struggles, imperfections and journeys.</p>
+            <p>I don't expect this letter to capture everything you mean to me. Some things are simply too big for a few paragraphs.</p>
+            <p>But today, I wanted to give you something that says: I see you. Not just as my person, but as Yvonne.</p>
+            <p>The woman with dreams of a ranch. The woman whose food deserves its own applause. The woman with the beautiful smile, the voice I enjoy hearing, and the dimples I keep noticing.</p>
+            <p>Happy birthday, Ivy Queen.</p>
+            <p>Keep growing. Keep dreaming. Keep becoming.</p>
+            <p class="signoff">With love. — Glane</p>
+          </article>
+        </div>
+        <div class="nav">
+          <button type="button" class="back" data-go-scene="3">‹ back</button>
+          <button type="button" class="btn" data-go-scene="5">One Last Chapter ✨ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 FINALE -->
+    <section id="chapter-05" class="scene scene--finale">
+      <div class="inner inner--narrow">
+        <h2 class="title">Your Story Continues.</h2>
+        <p class="quote">I hope one day you look around and find yourself standing on the ranch you once dreamed about. I hope you look back at the journey and smile at how far you have come.</p>
+        <p class="prose prose--champagne prose--heading">And until then, keep being Yvonne. Keep being Ivy. Keep being Queen. Keep being McQueen.</p>
+        <p class="finale-birthday">Happy birthday. Your story continues. ❤️</p>
+        <div class="finale-actions">
+          <button id="replayJourneyBtn" class="btn" type="button">Revisit The Journey ✨</button>
+          <button id="finalSurpriseBtn" class="pill" type="button">One Last Note ✨</button>
+        </div>
+        <p id="surpriseNote" class="surprise-note">“Your story is beautiful, and there is still so much of it left to write.”</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
