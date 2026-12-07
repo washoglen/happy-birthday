@@ -8,20 +8,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
 </head>
 <body>
   <div id="ambientBokeh" class="ambient-bokeh" aria-hidden="true"></div>
   <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
-  <audio id="bgMusicAudio" src="/audio/birthday-music.mp3" loop preload="none"></audio>
+  <audio id="bgMusicAudio" src="birthday-music.mp3" loop preload="none"></audio>
   <div class="global-progress" aria-hidden="true"><div id="globalProgressBar" class="global-progress__bar"></div></div>
 
   <main class="stage">
     <!-- 00 INVITATION -->
     <section id="chapter-00" class="scene scene--invitation is-active">
       <div class="invitation-bg" aria-hidden="true">
-        <img class="invitation-bg__img" src="/images/cover.png" alt="" onerror="this.style.display='none'" />
+        <img class="invitation-bg__img" src="cover.png" alt="" onerror="this.style.display='none'" />
         <div class="invitation-bg__overlay"></div>
       </div>
       <div class="inner invitation-stack">
@@ -39,7 +39,7 @@
       <div class="inner split">
         <div class="photo-frame">
           <img data-photo-slot src="/images/portrait-01.jpeg" alt="Portrait of Yvonne Kayaja" />
-          <div class="photo-frame__placeholder"><span>Yvonne Kayaja</span><code>assets/images/yvonne/portrait-01.jpg</code></div>
+          <div class="photo-frame__placeholder"><span>Yvonne Kayaja</span><code>portrait-01.jpg</code></div>
         </div>
         <div>
           <span class="eyebrow">THE DAY THE WORLD GOT YOU</span>
@@ -85,7 +85,7 @@
       <div class="inner split">
         <div class="photo-frame">
           <img data-photo-slot src="/images/editorial-02.jpg" alt="Yvonne" />
-          <div class="photo-frame__placeholder"><span>Yvonne</span><code>assets/images/yvonne/editorial-02.jpg</code></div>
+          <div class="photo-frame__placeholder"><span>Yvonne</span><code>editorial-02.jpg</code></div>
         </div>
         <div>
           <span class="eyebrow">BECOMING HER</span>
@@ -151,9 +151,9 @@
     </section>
   </main>
 
-  <script src="js/navigation.js"></script>
-  <script src="js/music.js"></script>
-  <script src="js/interactions.js"></script>
-  <script src="js/main.js"></script>
+  <script src="navigation.js"></script>
+  <script src="music.js"></script>
+  <script src="interactions.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
